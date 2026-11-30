@@ -20,7 +20,7 @@ export default async function MaterialsPage() {
           A few simple things, all together under $30. Good news: we provide Amazon links for all of them.
         </p>
         <div style={{ position: "relative", width: "100%", aspectRatio: "1/1", maxWidth: 420, margin: "0 auto 28px", borderRadius: 16, overflow: "hidden", boxShadow: "0 12px 40px rgba(26,45,107,0.18)" }}>
-          <Image src="/materials.webp" alt="Four sumi-e brushes, an ink stick, a small inkstone and a pad of rice paper on a table" fill style={{ objectFit: "cover" }} priority />
+          <Image src="/materials.webp" alt="Four sumi-e brushes, a bottle of ink, a small dish and a pad of paper on a table" fill style={{ objectFit: "cover" }} priority />
         </div>
         <MaterialsList country={country} />
       </div>

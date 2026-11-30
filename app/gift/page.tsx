@@ -3,12 +3,11 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import CheckoutButton from "../CheckoutButton";
 import FaqAccordion from "../FaqAccordion";
-import GiftBar from "./GiftBar";
+import CountdownBar from "../CountdownBar";
 import GiftCard from "./GiftCard";
 import { HappyCustomers } from "../ReviewsSection";
 import { headers } from "next/headers";
 import { currencyForCountry, currencySymbol } from "../../lib/pricing";
-import { BF_ANCHOR, BlackFridayTag, isBlackFriday } from "../../lib/black-friday";
 
 export const metadata: Metadata = {
   title: "Sumi-e Masterclass: Gift Someone You Love A Calm New Hobby",
@@ -32,7 +31,7 @@ const giftFaqs = (sym: string) => [
   },
   {
     q: 'Is anything shipped?',
-    a: `No. This is an online video course, so nothing arrives by post. If you'd like something to unwrap, wrap a brush set, an ink stick and inkstone, and a pad of rice paper (see the list above). Everything they need costs under ${sym}30.`,
+    a: `No. This is an online video course, so nothing arrives by post. If you'd like something to unwrap, wrap a brush set, a bottle of sumi or Chinese ink and a pad of paper (see the list above). Everything they need costs under ${sym}30.`,
   },
   {
     q: 'Can I send it to someone in another country?',
@@ -58,10 +57,10 @@ export default async function GiftPage() {
   );
   const priceBox = (id?: string) => (
     <div id={id} className="checkout-box" style={{ maxWidth: 520, margin: '0 auto', padding: '40px 44px', borderRadius: 14, border: '2px solid rgba(199,145,91,0.45)', background: '#ffffff', boxShadow: '0 4px 24px rgba(0,0,0,0.06)', textAlign: 'center' }}>
-      {bf ? <><BlackFridayTag /><div className="price-old">{sym}{BF_ANCHOR}</div></> : <div className="price-old price-value">A {sym}97 value</div>}
+      <div className="price-old price-value">A {sym}97 value</div>
       <p className="now-only" style={{ fontSize: 44, color: 'var(--ink)', fontWeight: 700, marginBottom: 8 }}>Gift it for <span style={{ color: '#2d4a8f' }}>{sym}49.99</span></p>
       <div className="price-note">One time payment. <span className="lifetime-break" />Lifetime access for them.</div>
-      <div style={{ marginTop: 20 }}><CheckoutButton href="/checkout?gift=1" label={<>Give This Gift</>} /></div>
+      <div style={{ marginTop: 20 }}><CheckoutButton /></div>
       <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginTop: 20 }}>
         <div style={{ flex: 1, height: 1, background: 'rgba(0,0,0,0.12)' }} />
         <p style={{ margin: 0, fontWeight: 500, fontSize: 16, whiteSpace: 'nowrap', color: 'var(--ink-muted)' }} className="guarantee-text">90 Day Money Back Guarantee</p>
@@ -77,11 +76,9 @@ export default async function GiftPage() {
       <p className="ps-note" style={{ marginTop: 20 }}>You choose the day it arrives on the next page.</p>
     </div>
   );
-
-  const bf = isBlackFriday();
   return (
     <main className="overflow-hidden">
-      <GiftBar />
+      <CountdownBar />
 
       <style dangerouslySetInnerHTML={{ __html: `
         :root {
@@ -431,7 +428,7 @@ export default async function GiftPage() {
             <div className="gift-two">
               <div>
                 <div style={{ position: 'relative', width: '100%', maxWidth: 460, aspectRatio: '1/1', margin: '0 auto', borderRadius: 16, overflow: 'hidden', boxShadow: '0 12px 40px rgba(26,45,107,0.2)' }}>
-                  <Image src="/materials.webp" alt="Four sumi-e brushes, an ink stick, a small inkstone and a pad of rice paper on a table" fill style={{ objectFit: 'cover' }} />
+                  <Image src="/materials.webp" alt="Four sumi-e brushes, a bottle of ink, a small dish and a pad of paper on a table" fill style={{ objectFit: 'cover' }} />
                 </div>
               </div>
               <div>
@@ -439,11 +436,10 @@ export default async function GiftPage() {
                 <p>Wrap the few things they&apos;ll need, and the gift email does the rest:</p>
                 <ul className="gift-list">
                   <li>A beginner sumi-e brush set</li>
-                  <li>An ink stick and a small inkstone</li>
-                  <li>A pad of rice paper</li>
+                  <li>A bottle of sumi or Chinese ink</li>
+                  <li>A pad of paper (rice paper if they&apos;re experienced)</li>
                 </ul>
-                <p>All together it&apos;s <strong>under {sym}30</strong> at any art shop, and they can start the moment they open the gift email.</p>
-                <p style={{ marginBottom: 0 }}><strong>Good news: we provide Amazon links for all of them.</strong></p>
+                <p style={{ marginBottom: 0 }}>All together it&apos;s <strong>under {sym}30</strong> at any art shop, and they can start the moment they open the gift email.</p>
               </div>
             </div>
           </section>
@@ -546,14 +542,14 @@ export default async function GiftPage() {
             <div className="module-card">
               <div className="module-label">Module 5</div>
               <h3><span style={{ color: 'var(--accent)' }}>Landscape Sumi-e</span> (Sansuiga)</h3>
-              <div className="module-sub">The traditional next step after the Four Gentlemen. Mountains, water, and mist — the scenery of classical Japanese ink painting.</div>
+              <div className="module-sub">The traditional next step after the Four Gentlemen. Mountains, water, and mist: the scenery of classical Japanese ink painting.</div>
               <div className="module-body">
                 <div className="module-img"><Image src="/module5.webp" alt="Module 5 - Landscape Sumi-e (Sansuiga)" fill style={{ objectFit: 'cover' }} /></div>
                 <ul>
                   <li>&#10022; <strong>Mountains and stone:</strong> the foundational strokes that give your landscape weight and distance</li>
                   <li>&#10022; <strong>Water, mist, and sky:</strong> how ink dilution and negative space bring movement and atmosphere</li>
                   <li>&#10022; <strong>Pine trees and bamboo groves:</strong> layering strokes to suggest entire forests with a few marks</li>
-                  <li>&#10022; <strong>Classical composition:</strong> foreground, middle, and distance — the three-depth rule behind every great sumi-e landscape</li>
+                  <li>&#10022; <strong>Classical composition:</strong> foreground, middle, and distance (the three-depth rule behind every great sumi-e landscape)</li>
                 </ul>
               </div>
             </div>

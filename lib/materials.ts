@@ -6,8 +6,8 @@ export type Material = { name: string; note: string; query: string };
 
 export const MATERIALS: Material[] = [
   { name: 'Sumi-e brush set', note: 'A beginner set of bamboo ink brushes', query: 'sumi-e brush set beginner' },
-  { name: 'Ink stick and inkstone', note: 'A sumi ink stick and a small inkstone to grind it on', query: 'sumi ink stick and inkstone set' },
-  { name: 'Rice paper pad', note: 'A pad of rice paper for ink painting', query: 'rice paper pad sumi-e painting' },
+  { name: 'Sumi or Chinese ink', note: 'A small bottle of liquid sumi or Chinese ink, ready to use', query: 'sumi ink bottle' },
+  { name: 'Paper pad', note: 'A pad of plain drawing paper (rice paper once you have some practice)', query: 'drawing paper pad' },
 ];
 
 // Amazon store per buyer country (Vercel's x-vercel-ip-country); everyone else gets amazon.com.
