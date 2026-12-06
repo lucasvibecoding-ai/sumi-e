@@ -5,9 +5,10 @@
 export type Material = { name: string; note: string; query: string };
 
 export const MATERIALS: Material[] = [
-  { name: 'Sumi-e brush set', note: 'A beginner set of bamboo ink brushes', query: 'sumi-e brush set beginner' },
+  { name: 'Watercolor brush set', note: 'Soft synthetic brushes: a few small pointed rounds and a wide flat brush for wetting the paper', query: 'watercolor brush set' },
   { name: 'Sumi or Chinese ink', note: 'A small bottle of liquid sumi or Chinese ink, ready to use', query: 'sumi ink bottle' },
-  { name: 'Paper pad', note: 'A pad of plain drawing paper (rice paper once you have some practice)', query: 'drawing paper pad' },
+  { name: 'Watercolor paper pad', note: "A watercolor pad or spiral sketchbook, at least 100 GSM (rice paper if you're experienced)", query: 'watercolor paper pad' },
+  { name: 'Small watercolor set (optional)', note: 'For the touches of color in the last two paintings', query: 'watercolor pan set 12 colors' },
 ];
 
 // Amazon store per buyer country (Vercel's x-vercel-ip-country); everyone else gets amazon.com.

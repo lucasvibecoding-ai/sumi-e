@@ -9,27 +9,27 @@ const faqs = [
   },
   {
     q: 'How much does everything cost to get started?',
-    a: "Under $30 total. A beginner sumi-e brush set ($10 to $15), an ink stick and small inkstone ($8 to $12), and a pad of rice paper ($5 to $10). The course includes a complete shopping guide with links. You do NOT need expensive specialty supplies.",
+    a: "Under $30 total. A set of soft watercolor brushes ($8 to $12), a bottle of sumi or Chinese ink ($6 to $8), and a pad of watercolor paper ($8 to $10). Rice paper is a nice upgrade once you're experienced. The course includes a complete shopping guide with links. You do NOT need expensive specialty supplies.",
   },
   {
     q: 'Will you tell me which materials to buy and where to get them?',
-    a: "Yes. Module 2 walks you through exactly which materials to start with based on the subjects you want to paint first. It also includes a shopping guide with specific links so you know exactly where to buy everything and what to avoid.",
+    a: "Yes. Module 2 walks you through exactly which materials to start with and how to set them up. It also includes a shopping guide with specific links so you know exactly where to buy everything and what to avoid.",
   },
   {
     q: 'What materials do I need for my first painting?',
-    a: "Everything you need costs under $30. A basic starter kit includes: a sumi-e brush, an ink stick (or bottled sumi ink), a small inkstone or felt mat, rice paper, and water. Module 2 covers exactly what to buy and where.",
+    a: "Everything you need costs under $30. A basic starter kit includes: a few soft watercolor brushes, a bottle of sumi or Chinese ink, a pad of watercolor paper, a small plate, a jar of water and some paper towels. Module 2 covers exactly what to buy and where.",
   },
   {
     q: 'Can I do this in a small apartment?',
-    a: "Absolutely. All you need is a desk or kitchen table, a small mat, and a cup of water. No studio, no workshop, no special equipment. Most of our students paint at their kitchen table. You can even do it on a lap desk.",
+    a: "Absolutely. All you need is a desk or kitchen table, a cup of water, and a few paper towels. No studio, no workshop, no special equipment. Most of our students paint at their kitchen table. You can even do it on a lap desk.",
   },
   {
     q: 'Will this work with materials available in my country?',
-    a: "Yes. The materials used in this course are available worldwide through online retailers. Sumi-e brush sets ship internationally, and most other supplies (ink sticks, rice paper, inkstones) are available anywhere. The course covers alternatives for hard-to-find items.",
+    a: "Yes. The materials used in this course are available worldwide through online retailers. Watercolor brushes, bottled ink and watercolor paper are sold almost everywhere, online and in local art shops. The course covers alternatives for hard-to-find items.",
   },
   {
     q: 'How much time does a painting take?',
-    a: "Your first sumi-e painting takes about 30 minutes to 1 hour from setup to finished. Grinding ink and loading the brush takes 10 to 15 minutes, painting takes 10 to 20 minutes, and drying plus signing takes another 5 to 10 minutes. It's one of the most rewarding creative hobbies for the time invested.",
+    a: "Your first sumi-e painting takes about 30 minutes to 1 hour from setup to finished. Setting out your ink, water and brushes takes 5 to 10 minutes, painting takes 10 to 20 minutes, and drying plus signing takes another 5 to 10 minutes. It's one of the most rewarding creative hobbies for the time invested.",
   },
   {
     q: 'How long until my work looks like the stunning pieces I see online?',
@@ -57,7 +57,7 @@ const faqs = [
   },
   {
     q: 'Is the ink dangerous or harmful to my skin?',
-    a: "No. Traditional sumi ink is non-toxic and has been used safely for over a thousand years. It can temporarily stain your hands gray, but it washes off easily with soap and water. The course recommends a small mat under your work to keep things clean, but even direct skin contact is completely harmless. There are no harsh chemicals involved.",
+    a: "No. Traditional sumi ink is non-toxic and has been used safely for over a thousand years. It can temporarily stain your hands gray, but it washes off easily with soap and water. The course has you keep paper towels nearby to keep things clean, but even direct skin contact is completely harmless. There are no harsh chemicals involved.",
   },
   {
     q: 'Have a specific question?',

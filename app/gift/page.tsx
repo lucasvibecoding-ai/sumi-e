@@ -31,7 +31,7 @@ const giftFaqs = (sym: string) => [
   },
   {
     q: 'Is anything shipped?',
-    a: `No. This is an online video course, so nothing arrives by post. If you'd like something to unwrap, wrap a brush set, a bottle of sumi or Chinese ink and a pad of paper (see the list above). Everything they need costs under ${sym}30.`,
+    a: `No. This is an online video course, so nothing arrives by post. If you'd like something to unwrap, wrap a brush set, a bottle of sumi or Chinese ink and a pad of watercolor paper (see the list above). Everything they need costs under ${sym}30.`,
   },
   {
     q: 'Can I send it to someone in another country?',
@@ -435,9 +435,9 @@ export default async function GiftPage() {
                 <h2 style={{ marginBottom: 20 }}>Want something to put under the tree?</h2>
                 <p>Wrap the few things they&apos;ll need, and the gift email does the rest:</p>
                 <ul className="gift-list">
-                  <li>A beginner sumi-e brush set</li>
+                  <li>A beginner set of soft watercolor brushes</li>
                   <li>A bottle of sumi or Chinese ink</li>
-                  <li>A pad of paper (rice paper if they&apos;re experienced)</li>
+                  <li>A pad of watercolor paper (rice paper if they&apos;re experienced)</li>
                 </ul>
                 <p style={{ marginBottom: 0 }}>All together it&apos;s <strong>under {sym}30</strong> at any art shop, and they can start the moment they open the gift email.</p>
               </div>
@@ -502,8 +502,8 @@ export default async function GiftPage() {
                 <div className="module-img"><Image src="/module2.webp" alt="Module 2 - Your Sumi-e Toolkit" fill style={{ objectFit: 'cover' }} /></div>
                 <ul>
                   <li>&#10022; The <strong>{sym}30 shopping list</strong> with exact product links that gives you everything you need for your first 10+ paintings</li>
-                  <li>&#10022; The <strong>best brushes for beginners</strong> and why a single mid-size brush is your secret weapon</li>
-                  <li>&#10022; <strong>Ink stick vs bottled sumi ink:</strong> which one to start with and why</li>
+                  <li>&#10022; The <strong>best brushes for beginners</strong> and why simple, soft watercolor brushes are all you need to start</li>
+                  <li>&#10022; <strong>Bottled ink:</strong> the ready-to-use Chinese or India ink we paint with in every lesson, no grinding needed</li>
                   <li>&#10022; How to <strong>set up your painting station</strong> at any desk or kitchen table in 10 minutes</li>
                 </ul>
               </div>
@@ -516,7 +516,7 @@ export default async function GiftPage() {
               <div className="module-body">
                 <div className="module-img"><Image src="/module3.webp" alt="Module 3 - Basic Techniques & Ink Effects" fill style={{ objectFit: 'cover' }} /></div>
                 <ul>
-                  <li>&#10022; How to <strong>grind your ink stick</strong> step by step for perfect, consistent tone</li>
+                  <li>&#10022; How to <strong>dilute your ink with water</strong> step by step for perfect, consistent tone</li>
                   <li>&#10022; The <strong>three ink tones</strong> (deep, medium, pale) and why your painting comes alive when you layer them</li>
                   <li>&#10022; <strong>Wet vs dry brush:</strong> how to control the depth and richness of your blacks</li>
                   <li>&#10022; <strong>Ink effects:</strong> bleeds, gradations, and negative space that bring your paper to life</li>

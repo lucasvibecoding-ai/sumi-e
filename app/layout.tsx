@@ -18,7 +18,7 @@ const outfit = Outfit({
 export const metadata: Metadata = {
   title: "Sumi-e: Learn The 700-Year Old Japanese Art Of Ink Painting",
   description:
-    "Learn the ancient Japanese art of sumi-e ink painting at home with no experience. Create beautiful ink paintings on rice paper in under 2 hours.",
+    "Learn the ancient Japanese art of sumi-e ink painting at home with no experience. Create beautiful ink paintings in under 2 hours.",
   icons: {
     icon: "/favicon.png",
   },

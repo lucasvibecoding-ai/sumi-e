@@ -12,7 +12,7 @@ import ReviewsSection, { HappyCustomers } from "./ReviewsSection";
 export const metadata: Metadata = {
   title: "Sumi-e: Learn The 700-Year Old Japanese Art Of Ink Painting",
   description:
-    "Learn the ancient Japanese art of sumi-e ink painting at home with no experience. Create beautiful ink paintings on rice paper in under 2 hours.",
+    "Learn the ancient Japanese art of sumi-e ink painting at home with no experience. Create beautiful ink paintings in under 2 hours.",
 };
 
 export default async function Home() {
@@ -287,7 +287,7 @@ export default async function Home() {
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: 16 }}>
                   <span style={{ color: 'var(--accent)', marginTop: 4, flexShrink: 0 }}>&#8594;</span>
                   <p style={{ margin: 0 }}>
-                    <strong style={{ color: 'var(--accent)' }}>transform blank rice paper into timeless ink art</strong> that you can frame, hang on your wall, or gift to someone you love.
+                    <strong style={{ color: 'var(--accent)' }}>transform a blank page into timeless ink art</strong> that you can frame, hang on your wall, or gift to someone you love.
                   </p>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: 16 }}>
@@ -316,7 +316,7 @@ export default async function Home() {
           <section style={{ padding: '48px 0 32px' }}>
             <h2 className="bonsai-center" style={{ marginBottom: 44 }}>Here&apos;s what most people don&apos;t realize.</h2>
             <p><strong>The most beautiful sumi-e paintings come from the simplest strokes.</strong></p>
-            <p>A loaded brush, a breath, and a single stroke across rice paper. {sym}30 of materials. That&apos;s all it takes to create something breathtaking.</p>
+            <p>A loaded brush, a breath, and a single stroke across the paper. {sym}30 of materials. That&apos;s all it takes to create something breathtaking.</p>
             <p>As long as the brush is held right and the ink is mixed correctly, <strong>the paper reveals its own beauty.</strong></p>
             <p>You load the brush. You breathe. You stroke. And suddenly, you&apos;re holding a piece of art.</p>
           </section>
@@ -363,7 +363,7 @@ export default async function Home() {
               <p><span style={{ color: 'var(--accent)', fontWeight: 700 }}>&rarr; Even if you&apos;ve never held a brush.</span> A clear step-by-step method that works with basic materials and zero experience.</p>
               <p><span style={{ color: 'var(--accent)', fontWeight: 700 }}>&rarr; Even if you think Japanese ink painting is too complex.</span> It&apos;s not. You just never had the right teacher.</p>
               <p><span style={{ color: 'var(--accent)', fontWeight: 700 }}>&rarr; Even if every craft you&apos;ve tried ended in frustration.</span> Sumi-e is forgiving by nature. Even &quot;mistakes&quot; become part of the painting&apos;s character.</p>
-              <p><span style={{ color: 'var(--accent)', fontWeight: 700 }}>&rarr; Even if you don&apos;t consider yourself &quot;artistic.&quot;</span> A brush, an ink stick, some paper, and a little patience. That&apos;s it.</p>
+              <p><span style={{ color: 'var(--accent)', fontWeight: 700 }}>&rarr; Even if you don&apos;t consider yourself &quot;artistic.&quot;</span> A brush, a bottle of ink, some paper, and a little patience. That&apos;s it.</p>
             </div>
           </section>
 
@@ -459,8 +459,8 @@ export default async function Home() {
                 <div className="module-img"><Image src="/module2.webp" alt="Module 2 - Your Sumi-e Toolkit" fill style={{ objectFit: 'cover' }} /></div>
                 <ul>
                   <li>&#10022; The <strong>{sym}30 shopping list</strong> with exact product links that gives you everything you need for your first 10+ paintings</li>
-                  <li>&#10022; The <strong>best brushes for beginners</strong> and why a single mid-size brush is your secret weapon</li>
-                  <li>&#10022; <strong>Ink stick vs bottled sumi ink:</strong> which one to start with and why</li>
+                  <li>&#10022; The <strong>best brushes for beginners</strong> and why simple, soft watercolor brushes are all you need to start</li>
+                  <li>&#10022; <strong>Bottled ink:</strong> the ready-to-use Chinese or India ink we paint with in every lesson, no grinding needed</li>
                   <li>&#10022; How to <strong>set up your painting station</strong> at any desk or kitchen table in 10 minutes</li>
                 </ul>
               </div>
@@ -473,7 +473,7 @@ export default async function Home() {
               <div className="module-body">
                 <div className="module-img"><Image src="/module3.webp" alt="Module 3 - Basic Techniques & Ink Effects" fill style={{ objectFit: 'cover' }} /></div>
                 <ul>
-                  <li>&#10022; How to <strong>grind your ink stick</strong> step by step for perfect, consistent tone</li>
+                  <li>&#10022; How to <strong>dilute your ink with water</strong> step by step for perfect, consistent tone</li>
                   <li>&#10022; The <strong>three ink tones</strong> (deep, medium, pale) and why your painting comes alive when you layer them</li>
                   <li>&#10022; <strong>Wet vs dry brush:</strong> how to control the depth and richness of your blacks</li>
                   <li>&#10022; <strong>Ink effects:</strong> bleeds, gradations, and negative space that bring your paper to life</li>
